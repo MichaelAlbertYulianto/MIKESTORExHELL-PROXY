@@ -1,0 +1,3 @@
+# MikeStore Proxy - akses NORMAL (semua fitur KECUALI Auto Pull)
+# 1 UID per baris. Baris diawali # diabaikan.
+210715

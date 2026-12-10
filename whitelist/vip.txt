@@ -1,0 +1,4 @@
+# MikeStore Proxy - akses VIP (semua fitur + Auto Pull)
+# 1 UID per baris. Baris diawali # diabaikan.
+172198
+366859
