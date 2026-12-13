@@ -1,3 +1,4 @@
 # MikeStore Proxy - akses NORMAL (semua fitur KECUALI Auto Pull)
 # 1 UID per baris. Baris diawali # diabaikan.
 210715
+172198 # Hazarodus | MS-MXM6PKKF-OSU3 | discord 869105259472097300
