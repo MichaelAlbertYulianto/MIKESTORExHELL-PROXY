@@ -1,3 +1,5 @@
 # MikeStore Proxy - akses MIKESTORExBJGACOR (fitur normal + Game BJ/BTK, tanpa Auto Pull)
 # 1 UID per baris. Baris diawali # diabaikan.
 721364 # AKUY
+284057
+704426
